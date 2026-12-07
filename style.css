@@ -1,0 +1,73 @@
+body {
+    background-color:beige;
+    font-family: arial , sans-serif;
+    font-size: 30px;
+text-align:center ;
+}
+h1 {
+    color:darkolivegreen;
+    font-size: 40px;
+    text-align:left;
+}
+p {
+    color:black;
+    font-size: 30px;
+}
+h2 {
+    color:darkolivergreen;
+    font-size: 40px;
+    text-align:left;
+}
+p{
+    color:black;
+    font-size:30px;
+}
+h3 { 
+    color:darkolivegreen;
+    font-size: 40px;
+    text-align:left;
+}
+p{
+    color:black;
+    font-size:30px;
+}
+h4 {
+    color:darkolivegreen;
+    font-size:40px;
+    text-align:left;
+    font-weight:bold
+}
+p{
+    color:black;
+    font-size:30px;
+}
+h5 {
+    color:darkolivegreen;
+    font-size:40px;
+    text-align:left;
+    font-weight:bold;
+}
+p{
+    color:black;
+    font-size:30px;
+}
+h6 {
+    color:darkolivegreen;
+    font-size:40px;
+    text-align:left;
+    font-weight:bold;
+}
+p{
+    color:black;
+    font-size:30px;
+}
+h6 {
+    color:darkolivegreen;
+    font-size:40px;
+    text-align:left;
+    font-weight:bold;
+}
+p{
+    color:black;
+    font-size:30px;
+}
